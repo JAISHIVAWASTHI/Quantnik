@@ -2,4 +2,3 @@ venv_quantnik
 vectordb
 __pycache__/
 models
-jira_servies.py
